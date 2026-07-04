@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #F6F3EC;
+  color: #2C2A26;
+}
+
+.label-tag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: #2C2A26;
+  color: #F6F3EC;
+  padding: 2px 8px 3px;
+  border-radius: 2px;
+  display: inline-block;
+}
+
+.shelf-line {
+  border-bottom: 1px solid #DDD6C7;
+}
